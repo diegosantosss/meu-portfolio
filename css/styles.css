@@ -183,3 +183,45 @@ a:focus-visible, button:focus-visible { outline: 2px solid #8cf5ad; outline-offs
     *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
     [data-aos] { opacity: 1 !important; transform: none !important; }
 }
+
+
+/* Client assignment nested within the employer's career timeline. */
+.client-assignment {
+    position: relative;
+    margin-top: 2rem;
+    margin-left: .25rem;
+    padding: 1.35rem 1.5rem;
+    border: 1px solid #8cf5ad24;
+    border-left: 2px solid #8cf5ad66;
+    border-radius: 0 1rem 1rem 0;
+    background: linear-gradient(110deg, #8cf5ad08, #151719);
+}
+.client-assignment::before {
+    content: '';
+    position: absolute;
+    top: 2rem;
+    left: -3.5rem;
+    width: 3.5rem;
+    border-top: 1px solid #8cf5ad66;
+}
+.client-assignment::after {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: calc(2rem - 4px);
+    width: 10px;
+    height: 10px;
+    border: 2px solid #8cf5ad;
+    border-radius: 50%;
+    background: #151719;
+}
+.client-assignment-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1.5rem; }
+.client-assignment-label { margin-bottom: .4rem; color: #9eabc8; font-size: .65rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.client-assignment h4 { color: #dbe6ff; font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+.client-assignment-role { margin-top: .35rem; color: #8cf5ad; font-size: .875rem; }
+.client-assignment-date { color: #9eabc8; font: .75rem/1.6 monospace; }
+.client-assignment-description { margin-top: 1rem; color: #9eabc8; font-size: .875rem; line-height: 1.8; overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+    .client-assignment { margin-left: 0; padding: 1.1rem; }
+    .client-assignment::before { left: -3.25rem; width: 3.25rem; }
+}

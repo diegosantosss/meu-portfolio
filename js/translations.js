@@ -32,6 +32,11 @@ const translations = {
         "tech-devops": "DevOps & Tools",
 
 
+        "bv-client-label": "Atuação no cliente",
+        "bv-client-role": "Desenvolvedor de Software Pleno",
+        "bv-client-date": "Set 2026 — Atual",
+        "bv-client-description": "Atuação em serviços back-end para o setor bancário com Java e Spring Boot, no desenvolvimento e manutenção de microsserviços, APIs REST e integrações orientadas a eventos. Foco em governança de mensageria e integração de plataformas corporativas, considerando requisitos de segurança, escalabilidade, alta disponibilidade e confiabilidade dos canais digitais.",
+
         // ACCENTURE
         "exp-accenture-full":
             "<li>• Desenvolvimento e evolução de soluções de software sob medida utilizando Java e Spring Boot, com foco em qualidade, escalabilidade e manutenibilidade.</li>" +
@@ -155,6 +160,11 @@ const translations = {
         "tech-data": "Data",
         "tech-devops": "DevOps & Tools",
 
+
+        "bv-client-label": "Client assignment",
+        "bv-client-role": "Software Developer (Mid-level)",
+        "bv-client-date": "Sep 2026 — Present",
+        "bv-client-description": "Back-end development for the banking sector using Java and Spring Boot, building and maintaining microservices, REST APIs, and event-driven integrations. Focused on messaging governance and enterprise platform integration, addressing security, scalability, high availability, and reliability requirements for digital channels.",
 
         // ACCENTURE
         "exp-accenture-full":
