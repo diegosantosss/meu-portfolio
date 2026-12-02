@@ -6,6 +6,19 @@ const translations = {
         "notebook-touch": "Toque para ligar ou desligar",
         "portrait-stack": "Stack Principal",
 
+        "cv-view": "Ver currículo",
+        "cv-title": "Currículo",
+        "cv-download": "Baixar CV",
+        "cv-close": "Fechar currículo",
+        "cv-loading": "Carregando currículo…",
+        "cv-error": "Não foi possível carregar a prévia. Você pode tentar novamente ou abrir o PDF.",
+        "cv-retry": "Tentar novamente",
+        "cv-open-pdf": "Abrir PDF",
+        "cv-page": "Página",
+        "cv-of": "de",
+        "cv-zoom-out": "Diminuir zoom",
+        "cv-zoom-in": "Aumentar zoom",
+
         // NAV
         "nav-about": "Sobre",
         "nav-career": "Carreira",
@@ -134,6 +147,19 @@ const translations = {
         "notebook-mouse": "Hover or press Enter",
         "notebook-touch": "Tap to turn on or off",
         "portrait-stack": "Primary Stack",
+
+        "cv-view": "View CV",
+        "cv-title": "Résumé",
+        "cv-download": "Download CV",
+        "cv-close": "Close résumé",
+        "cv-loading": "Loading résumé…",
+        "cv-error": "Could not load the preview. You can try again or open the PDF.",
+        "cv-retry": "Try again",
+        "cv-open-pdf": "Open PDF",
+        "cv-page": "Page",
+        "cv-of": "of",
+        "cv-zoom-out": "Zoom out",
+        "cv-zoom-in": "Zoom in",
 
         // NAV
         "nav-about": "About",
