@@ -95,6 +95,8 @@ const translations = {
             "<li>• Atuação seguindo procedimentos e boas práticas de atendimento e suporte.</li>",
 
 
+        "ferro-date": "Nov 2023 – Mar 2025",
+
         // FERROFORT
         "exp-ferro-full":
             "<li>• Gestão de processos internos e organização de dados administrativos.</li>" +
@@ -236,6 +238,8 @@ const translations = {
             "<li>• Registration, monitoring, and resolution of technical support requests.</li>" +
             "<li>• Work following support procedures and technical service best practices.</li>",
 
+
+        "ferro-date": "Nov 2023 – Mar 2025",
 
         // FERROFORT
         "exp-ferro-full":
